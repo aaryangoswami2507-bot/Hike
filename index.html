@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="HIKE — Dominate every step. Premium performance shoes engineered for impact, built for warriors. Shop the boldest footwear in street and sport.">
+    <title>HIKE — Dominate Every Step</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Particle Canvas Background -->
+    <canvas id="particles"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">HIKE</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero">HOME</a></li>
+                <li><a href="#products">SHOES</a></li>
+                <li><a href="#about">ABOUT</a></li>
+                <li><a href="#features">WHY US</a></li>
+                <li><a href="#testimonials">REVIEWS</a></li>
+            </ul>
+            <a href="#products" class="nav-cta">SHOP NOW</a>
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-effects">
+            <div class="hero-glow hero-glow-1"></div>
+            <div class="hero-glow hero-glow-2"></div>
+            <div class="hero-grid"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge reveal-up">
+                <span class="badge-dot"></span>
+                NEW COLLECTION 2026
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line reveal-up" data-delay="100">DOMINATE</span>
+                <span class="title-line reveal-up" data-delay="200">EVERY <span class="highlight">STEP</span></span>
+            </h1>
+            <p class="hero-subtitle reveal-up" data-delay="350">Performance meets power. Engineered for those who refuse to stop.</p>
+            <div class="hero-actions reveal-up" data-delay="500">
+                <a href="#products" class="btn btn-primary">
+                    <span class="btn-text">SHOP NOW</span>
+                    <span class="btn-icon">→</span>
+                    <div class="btn-glow"></div>
+                </a>
+                <a href="#about" class="btn btn-outline">
+                    <span class="btn-text">OUR STORY</span>
+                </a>
+            </div>
+            <div class="hero-stats reveal-up" data-delay="650">
+                <div class="stat">
+                    <span class="stat-number" data-count="50">0</span><span class="stat-suffix">K+</span>
+                    <span class="stat-label">ATHLETES</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-count="120">0</span><span class="stat-suffix">+</span>
+                    <span class="stat-label">MODELS</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-count="35">0</span><span class="stat-suffix">+</span>
+                    <span class="stat-label">COUNTRIES</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-shoe reveal-up" data-delay="300">
+            <img src="images/shoe1.png" alt="HIKE Velocity X - Premium Performance Shoe" class="hero-shoe-img">
+            <div class="shoe-shadow"></div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-line"></div>
+            <span>SCROLL</span>
+        </div>
+    </section>
+
+    <!-- Featured Shoes Section -->
+    <section class="section products" id="products">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag reveal-up">COLLECTION</span>
+                <h2 class="section-title reveal-up" data-delay="100">FEATURED <span class="highlight">SHOES</span></h2>
+                <p class="section-desc reveal-up" data-delay="200">Precision-crafted footwear for the unstoppable.</p>
+            </div>
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card reveal-up" data-delay="100">
+                    <div class="product-badge">NEW</div>
+                    <div class="product-image">
+                        <img src="images/shoe1.png" alt="HIKE Velocity X">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">QUICK VIEW</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">VELOCITY X</h3>
+                        <p class="product-category">PERFORMANCE RUNNER</p>
+                        <div class="product-bottom">
+                            <span class="product-price">$189.99</span>
+                            <button class="add-cart-btn" aria-label="Add to cart">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 2 -->
+                <div class="product-card reveal-up" data-delay="200">
+                    <div class="product-badge hot">HOT</div>
+                    <div class="product-image">
+                        <div class="product-placeholder" data-shoe="2">
+                            <svg viewBox="0 0 200 200" class="shoe-svg"><use href="#shoe-icon"/></svg>
+                        </div>
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">QUICK VIEW</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">SHADOW STRIKE</h3>
+                        <p class="product-category">STREET DOMINATOR</p>
+                        <div class="product-bottom">
+                            <span class="product-price">$219.99</span>
+                            <button class="add-cart-btn" aria-label="Add to cart">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 3 -->
+                <div class="product-card reveal-up" data-delay="300">
+                    <div class="product-image">
+                        <div class="product-placeholder" data-shoe="3">
+                            <svg viewBox="0 0 200 200" class="shoe-svg"><use href="#shoe-icon"/></svg>
+                        </div>
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">QUICK VIEW</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">APEX PRO</h3>
+                        <p class="product-category">BASKETBALL ELITE</p>
+                        <div class="product-bottom">
+                            <span class="product-price">$249.99</span>
+                            <button class="add-cart-btn" aria-label="Add to cart">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 4 -->
+                <div class="product-card reveal-up" data-delay="400">
+                    <div class="product-badge">NEW</div>
+                    <div class="product-image">
+                        <div class="product-placeholder" data-shoe="4">
+                            <svg viewBox="0 0 200 200" class="shoe-svg"><use href="#shoe-icon"/></svg>
+                        </div>
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">QUICK VIEW</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">TITAN FORCE</h3>
+                        <p class="product-category">TRAIL WARRIOR</p>
+                        <div class="product-bottom">
+                            <span class="product-price">$199.99</span>
+                            <button class="add-cart-btn" aria-label="Add to cart">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 5 -->
+                <div class="product-card reveal-up" data-delay="500">
+                    <div class="product-badge hot">HOT</div>
+                    <div class="product-image">
+                        <div class="product-placeholder" data-shoe="5">
+                            <svg viewBox="0 0 200 200" class="shoe-svg"><use href="#shoe-icon"/></svg>
+                        </div>
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">QUICK VIEW</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">BLAZE ULTRA</h3>
+                        <p class="product-category">SPEED RACER</p>
+                        <div class="product-bottom">
+                            <span class="product-price">$229.99</span>
+                            <button class="add-cart-btn" aria-label="Add to cart">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 6 -->
+                <div class="product-card reveal-up" data-delay="600">
+                    <div class="product-image">
+                        <div class="product-placeholder" data-shoe="6">
+                            <svg viewBox="0 0 200 200" class="shoe-svg"><use href="#shoe-icon"/></svg>
+                        </div>
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">QUICK VIEW</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">PHANTOM X</h3>
+                        <p class="product-category">STEALTH EDITION</p>
+                        <div class="product-bottom">
+                            <span class="product-price">$269.99</span>
+                            <button class="add-cart-btn" aria-label="Add to cart">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About HIKE Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-visual">
+                    <div class="about-image-wrapper reveal-left">
+                        <div class="about-image">
+                            <img src="images/shoe1.png" alt="HIKE Shoe Closeup">
+                            <div class="about-image-overlay"></div>
+                        </div>
+                        <div class="about-float-badge">
+                            <span class="float-number">EST.</span>
+                            <span class="float-year">2020</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <span class="section-tag reveal-up">ABOUT US</span>
+                    <h2 class="about-title reveal-up" data-delay="100">WE DON'T MAKE <span class="highlight">SHOES.</span><br>WE FORGE <span class="highlight">WEAPONS.</span></h2>
+                    <p class="about-text reveal-up" data-delay="200">HIKE was born on the streets and tested on the battlefield. We don't follow trends — we destroy them. Every thread, every sole, every stitch is engineered to give you an unfair advantage.</p>
+                    <p class="about-text reveal-up" data-delay="300">Our shoes aren't just footwear. They're a statement. A declaration that you refuse to be average, refuse to blend in, refuse to slow down. When you lace up HIKE, you're not just wearing a shoe — you're wearing ambition.</p>
+                    <div class="about-highlights reveal-up" data-delay="400">
+                        <div class="about-highlight">
+                            <div class="highlight-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+                            </div>
+                            <div>
+                                <strong>IMPACT-READY</strong>
+                                <span>Carbon-fiber reinforced soles</span>
+                            </div>
+                        </div>
+                        <div class="about-highlight">
+                            <div class="highlight-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                            </div>
+                            <div>
+                                <strong>BATTLE-TESTED</strong>
+                                <span>Lab-certified durability</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="section features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag reveal-up">DOMINANCE</span>
+                <h2 class="section-title reveal-up" data-delay="100">WHY CHOOSE <span class="highlight">HIKE</span></h2>
+                <p class="section-desc reveal-up" data-delay="200">Built different. Designed to dominate.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card reveal-up" data-delay="100">
+                    <div class="feature-icon-wrap">
+                        <div class="feature-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+                        </div>
+                        <div class="feature-icon-glow"></div>
+                    </div>
+                    <h3 class="feature-title">ENGINEERED FOR IMPACT</h3>
+                    <p class="feature-desc">Every component precision-engineered for maximum performance and explosive energy return on every stride.</p>
+                </div>
+                <div class="feature-card reveal-up" data-delay="200">
+                    <div class="feature-icon-wrap">
+                        <div class="feature-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                        </div>
+                        <div class="feature-icon-glow"></div>
+                    </div>
+                    <h3 class="feature-title">BUILT FOR WARRIORS</h3>
+                    <p class="feature-desc">Military-grade materials fused with cutting-edge design. These shoes endure what others can't.</p>
+                </div>
+                <div class="feature-card reveal-up" data-delay="300">
+                    <div class="feature-icon-wrap">
+                        <div class="feature-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                        </div>
+                        <div class="feature-icon-glow"></div>
+                    </div>
+                    <h3 class="feature-title">ZERO COMPROMISE</h3>
+                    <p class="feature-desc">We obsess over every detail, from thread density to cushion pressure. Perfection isn't optional.</p>
+                </div>
+                <div class="feature-card reveal-up" data-delay="400">
+                    <div class="feature-icon-wrap">
+                        <div class="feature-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        </div>
+                        <div class="feature-icon-glow"></div>
+                    </div>
+                    <h3 class="feature-title">STREET SUPREMACY</h3>
+                    <p class="feature-desc">Dominate the concrete jungle. Our street line merges raw power aesthetics with all-day comfort.</p>
+                </div>
+                <div class="feature-card reveal-up" data-delay="500">
+                    <div class="feature-icon-wrap">
+                        <div class="feature-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>
+                        </div>
+                        <div class="feature-icon-glow"></div>
+                    </div>
+                    <h3 class="feature-title">FEARLESS DESIGN</h3>
+                    <p class="feature-desc">Bold silhouettes that turn heads. Our design language speaks louder than words ever could.</p>
+                </div>
+                <div class="feature-card reveal-up" data-delay="600">
+                    <div class="feature-icon-wrap">
+                        <div class="feature-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/></svg>
+                        </div>
+                        <div class="feature-icon-glow"></div>
+                    </div>
+                    <h3 class="feature-title">UNSTOPPABLE TECH</h3>
+                    <p class="feature-desc">Proprietary cushioning system that absorbs impact and returns pure energy. Science in every step.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag reveal-up">VOICES</span>
+                <h2 class="section-title reveal-up" data-delay="100">WHAT <span class="highlight">WARRIORS</span> SAY</h2>
+            </div>
+            <div class="testimonials-slider" id="testimonialSlider">
+                <div class="testimonials-track" id="testimonialTrack">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"I've worn every brand out there. Nothing comes close to HIKE. The Velocity X gave me an edge I didn't know existed. It's like strapping rockets to my feet."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">MJ</div>
+                            <div>
+                                <strong class="author-name">MARCUS JOHNSON</strong>
+                                <span class="author-role">Pro Athlete</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"HIKE doesn't just make shoes — they make statements. I get stopped on the street every single time I wear my Shadow Strikes. The design is otherworldly."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">SK</div>
+                            <div>
+                                <strong class="author-name">SARAH KANE</strong>
+                                <span class="author-role">Streetwear Influencer</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"Ran my first ultra-marathon in the Titan Force. 50 miles, zero blisters, maximum grip. HIKE is the real deal. I'm never going back to my old brand."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">DW</div>
+                            <div>
+                                <strong class="author-name">DEREK WILLIAMS</strong>
+                                <span class="author-role">Ultra Runner</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"The Phantom X is hands-down the most comfortable and aggressive shoe I've ever owned. It's like wearing a piece of the future. HIKE gets it."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">AL</div>
+                            <div>
+                                <strong class="author-name">ALEX LUNA</strong>
+                                <span class="author-role">Basketball Coach</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider-controls">
+                    <button class="slider-btn slider-prev" id="prevBtn" aria-label="Previous testimonial">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+                    </button>
+                    <div class="slider-dots" id="sliderDots"></div>
+                    <button class="slider-btn slider-next" id="nextBtn" aria-label="Next testimonial">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="cta-section">
+        <div class="cta-bg-effects">
+            <div class="cta-glow"></div>
+        </div>
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title reveal-up">READY TO <span class="highlight">DOMINATE?</span></h2>
+                <p class="cta-text reveal-up" data-delay="100">Join the movement. 50,000+ warriors already walk with HIKE.</p>
+                <a href="#products" class="btn btn-primary btn-lg reveal-up" data-delay="200">
+                    <span class="btn-text">SHOP THE COLLECTION</span>
+                    <span class="btn-icon">→</span>
+                    <div class="btn-glow"></div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo">
+                        <span class="logo-icon">⚡</span>
+                        <span class="logo-text">HIKE</span>
+                    </a>
+                    <p class="footer-desc">Dominate every step. Premium performance footwear engineered for impact, designed for warriors.</p>
+                    <div class="footer-socials">
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter / X">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4l11.733 16h4.267l-11.733-16z"/><path d="M4 20l6.768-6.768M20 4l-6.768 6.768"/></svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="YouTube">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.54 6.42a2.78 2.78 0 00-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 00-1.94 2A29 29 0 001 11.75a29 29 0 00.46 5.33A2.78 2.78 0 003.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 001.94-1.98 29 29 0 00.46-5.37 29 29 0 00-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="TikTok">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12a4 4 0 104 4V4a5 5 0 005 5"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links-group">
+                    <h4 class="footer-heading">SHOP</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">New Arrivals</a></li>
+                        <li><a href="#">Best Sellers</a></li>
+                        <li><a href="#">Running</a></li>
+                        <li><a href="#">Basketball</a></li>
+                        <li><a href="#">Street</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-group">
+                    <h4 class="footer-heading">COMPANY</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-group">
+                    <h4 class="footer-heading">SUPPORT</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 HIKE. ALL RIGHTS RESERVED.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SVG Defs for shoe icons -->
+    <svg style="display:none">
+        <defs>
+            <symbol id="shoe-icon" viewBox="0 0 200 200">
+                <path d="M30 130 Q30 100 60 90 L80 85 Q100 80 120 85 L160 95 Q180 100 185 115 L190 135 Q190 150 175 155 L40 155 Q30 155 30 145 Z" fill="none" stroke="currentColor" stroke-width="2" opacity="0.6"/>
+                <path d="M60 90 Q70 70 90 65 Q110 60 120 70 L120 85" fill="none" stroke="currentColor" stroke-width="2" opacity="0.4"/>
+                <line x1="70" y1="155" x2="70" y2="148" stroke="currentColor" stroke-width="1.5" opacity="0.3"/>
+                <line x1="100" y1="155" x2="100" y2="148" stroke="currentColor" stroke-width="1.5" opacity="0.3"/>
+                <line x1="130" y1="155" x2="130" y2="148" stroke="currentColor" stroke-width="1.5" opacity="0.3"/>
+                <line x1="160" y1="155" x2="160" y2="148" stroke="currentColor" stroke-width="1.5" opacity="0.3"/>
+            </symbol>
+        </defs>
+    </svg>
+
+    <script src="script.js"></script>
+</body>
+</html>
